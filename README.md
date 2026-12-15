@@ -1,4 +1,5 @@
 # Retail Analytics Pipeline
+[![Data Pipeline CI](https://github.com/vaishnavid-star/retail-analytics-pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/vaishnavid-star/retail-analytics-pipeline/actions/workflows/pipeline.yml)
 
 A local data engineering portfolio example using Python, DuckDB and dbt with synthetic order change events. It demonstrates idempotent event ingestion, latest-version deduplication, logical deletes, fact modeling and sales reconciliation.
 
